@@ -79,6 +79,18 @@ Citations it understands: `Article 5 REMIT`, `Art. 8(1a) REMIT`, `Article 10 IR 
 Remote endpoint: `https://remit-mcp.skraptt.workers.dev/mcp` (Streamable HTTP, no
 authentication). In Claude: Settings → Connectors → Add custom connector.
 
+In Google Antigravity: until the plugin is listed in the Marketplace, add it under
+Manage MCP Servers → View raw config, or run `agy mcp add`, with this entry in
+`mcp_config.json`:
+
+```json
+{"mcpServers": {"remit": {"url": "https://remit-mcp.skraptt.workers.dev/mcp"}}}
+```
+
+The plugin manifest for the Antigravity Marketplace is in `.antigravity-plugin/plugin.json`
+(with `mcp_config.json` at the repository root); check it with
+`agy plugin validate --strict .`.
+
 Local:
 
 ```bash
