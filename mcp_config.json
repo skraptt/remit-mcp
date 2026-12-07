@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "remit": {
+      "url": "https://remit-mcp.skraptt.workers.dev/mcp"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "eu-remit",
+  "displayName": "REMIT Compliance",
+  "version": "1.1.1",
+  "description": "EU REMIT energy market rules for your agent: regulation, implementing acts, ACER guidance, Q&As and TRUM, linked article by article.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "What does Article 15 REMIT require for suspicious transaction reporting, and what does ACER's guidance add?",
+    "Which REMIT II reporting obligations apply on 1 January 2027, and what comes next?",
+    "Explain TRUM field 30 and how it should be filled in."
+  ],
+  "author": {
+    "name": "Tarik Temur",
+    "url": "https://github.com/skraptt"
+  },
+  "homepage": "https://github.com/skraptt/remit-mcp#readme",
+  "repository": "https://github.com/skraptt/remit-mcp",
+  "license": "Apache-2.0",
+  "keywords": ["remit", "energy", "compliance", "acer", "market-abuse", "eu-law", "regulation"]
+}
