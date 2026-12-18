@@ -221,9 +221,9 @@
     "url": "https://acer.europa.eu/sites/default/files/REMIT/REMIT%20Reporting%20Guidance/REMIT-reporting-phase-1/ACER-REMIT-Transaction-User-Manual-v8-2026.pdf",
     "sourceUrl": "https://acer.europa.eu/sites/default/files/REMIT/REMIT%20Reporting%20Guidance/REMIT-reporting-phase-1/ACER-REMIT-Transaction-User-Manual-v8-2026.pdf",
     "contentType": "application/pdf",
-    "bytes": 2910532,
-    "sha256": "2f282890cb24ac6bb4f868317720722826666342041e801f4e4fc1c50636553e",
-    "fetchedAt": "2026-11-05T13:20:19.447Z"
+    "bytes": 2339807,
+    "sha256": "72744bf8315c5d24df0dccf27fedb03d48eaff75292baa87a886b24d918fedd7",
+    "fetchedAt": "2026-12-18T11:29:06.982Z"
   },
   "ACER-TRUM-7": {
     "id": "ACER-TRUM-7",
@@ -247,9 +247,9 @@
     "url": "https://www.acer.europa.eu/sites/default/files/REMIT/REMIT%20Reporting%20Guidance/REMIT-reporting-phase-1/ACER-REMIT-TRUM-Guidance-on-reporting-exposure-under-REMIT.pdf",
     "sourceUrl": "https://www.acer.europa.eu/sites/default/files/REMIT/REMIT%20Reporting%20Guidance/REMIT-reporting-phase-1/ACER-REMIT-TRUM-Guidance-on-reporting-exposure-under-REMIT.pdf",
     "contentType": "application/pdf",
-    "bytes": 722414,
-    "sha256": "ecf543450437a878bc4910afa96c0329ca0b6a8ab8473d7761c642cf1f1b57e9",
-    "fetchedAt": "2026-11-03T14:32:15.510Z"
+    "bytes": 692336,
+    "sha256": "503160b4046a5bb53ff3a574140bb017281e1897e52c55bb665fc17564e401d4",
+    "fetchedAt": "2026-12-18T11:29:18.196Z"
   },
   "ACER-MOP": {
     "id": "ACER-MOP",

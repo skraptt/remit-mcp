@@ -15,8 +15,8 @@
 = ACER-MANUAL-2026           unchanged
 = ACER-UMM-GUIDANCE          unchanged
 = ACER-OL-ALGO               unchanged
-✓ ACER-TRUM                    2910532 B  https://acer.europa.eu/sites/default/files/REMIT/REMIT%20Reporting%20Guidance/REMIT-reporting-phase-1/ACER-REMIT-Transaction-User-Manual-v8-2026.pdf
+✓ ACER-TRUM                    2339807 B  https://acer.europa.eu/sites/default/files/REMIT/REMIT%20Reporting%20Guidance/REMIT-reporting-phase-1/ACER-REMIT-Transaction-User-Manual-v8-2026.pdf
 = ACER-TRUM-7                unchanged
-= ACER-EXPOSURE              unchanged
+✓ ACER-EXPOSURE                 692336 B  https://www.acer.europa.eu/sites/default/files/REMIT/REMIT%20Reporting%20Guidance/REMIT-reporting-phase-1/ACER-REMIT-TRUM-Guidance-on-reporting-exposure-under-REMIT.pdf
 = ACER-MOP                   unchanged
 = ACER-WHAT-TO-REPORT-2026   unchanged
